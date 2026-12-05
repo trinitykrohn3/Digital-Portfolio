@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/webp" href="favicon.webp">
     <title>Trinity Krohn - Digital Portfolio</title>
     <style>
         * {
@@ -355,6 +356,14 @@
             opacity: 0.9;
         }
 
+        .project-link {
+            display: inline-block;
+            position: relative;
+            margin-top: 1rem;
+            color: inherit;
+            font-weight: 600;
+        }
+
         /* Involvement */
         .involvement-grid {
             display: grid;
@@ -671,13 +680,17 @@
                 <div class="job-card fade-in stagger-1">
                     <div class="job-header">
                         <div>
-                            <div class="job-title">Incoming Chief Data Office Intern</div>
+                            <div class="job-title">Data Engineering Intern</div>
                             <div class="company">Wells Fargo</div>
                         </div>
                         <div class="location-date">
                             Charlotte, NC<br>June 2026 - August 2026
                         </div>
                     </div>
+                    <ul class="achievements">
+                        <li>Shipped a production feature for an enterprise metadata governance platform in three weeks using Devin AI, and trained 30+ senior engineers on AI-assisted development workflows.</li>
+                        <li>Built 15+ React and TypeScript components and developed Playwright end-to-end tests to support enterprise metadata management.</li>
+                    </ul>
                 </div>
                 <div class="job-card fade-in stagger-1">
                     <div class="job-header">
@@ -783,6 +796,37 @@
         <section class="section" id="projects">
             <h2>Featured Projects</h2>
             <div class="projects-grid">
+                <div class="project-card fade-in stagger-1">
+                    <div class="project-header">
+                        <h3 class="project-title">SORAA</h3>
+                    </div>
+                    <p class="project-description"><strong>Co-Founder</strong></p>
+                    <p class="project-description">
+                        Building an AI-powered platform that helps small brands and micro-creators find each other
+                        and collaborate on paid campaigns.
+                    </p>
+                    <a class="project-link" href="https://joinsoraa.com/">Visit SORAA</a>
+                </div>
+
+                <div class="project-card fade-in stagger-2">
+                    <div class="project-header">
+                        <h3 class="project-title">AI CareerGPS</h3>
+                        <span class="project-date">Sep 2026 - Present</span>
+                    </div>
+                    <p class="project-description"><strong>Microsoft Capstone, Product Owner</strong></p>
+                    <p class="project-description">
+                        Proposed and am building an AI-powered career platform that uses resume parsing, job-posting
+                        retrieval, and O*NET data to identify skill gaps and generate evidence-backed recommendations.
+                        I collaborate with the team to guide product priorities.
+                    </p>
+                    <p class="project-description">
+                        I’m designing the central orchestrator in Microsoft Azure AI Foundry to coordinate 7 specialized
+                        agents and built the Projects Agent to recommend hands-on projects based on students’ skill gaps
+                        and target roles.
+                    </p>
+                    <a class="project-link" href="https://careergps-web.braveocean-bda6ef4f.northcentralus.azurecontainerapps.io/signup">Try CareerGPS</a>
+                </div>
+
                 <div class="project-card fade-in stagger-1">
                     <div class="project-header">
                         <h3 class="project-title">AI Chatbot for Entrepreneurs</h3>
