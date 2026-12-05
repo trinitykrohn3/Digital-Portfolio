@@ -100,8 +100,8 @@
         }
 
         .profile-photo {
-            width: 200px;
-            height: 200px;
+            width: clamp(240px, 32vw, 260px);
+            aspect-ratio: 1;
             border-radius: 50%;
             position: relative;
             overflow: hidden;
@@ -121,10 +121,10 @@
 
         .profile-photo img[src="headshotbywindow.webp"] {
             position: absolute;
-            width: 226%;
+            width: 160%;
             height: auto;
-            left: -97%;
-            top: -77%;
+            left: -54%;
+            top: -42%;
         }
 
         .profile-photo:hover {
